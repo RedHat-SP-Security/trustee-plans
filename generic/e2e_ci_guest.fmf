@@ -15,7 +15,7 @@ discover:
     how: fmf
     url: https://github.com/RedHat-SP-Security/trustee-tests.git
     ref: main
-    filter: tag:CI-Tier-1-guest
+    filter: component:trustee-guest-components & tag:CI-Tier-1
 
 execute:
     how: tmt
