@@ -15,7 +15,12 @@ discover:
     how: fmf
     url: https://github.com/RedHat-SP-Security/trustee-tests.git
     ref: main
-    filter: tag:CI-Tier-1-kbs
+    filter: component:trustee-kbs & tag:CI-Tier-1
+
+  - name: Downstream_tests_kbs
+    how: fmf
+    url: https://gitlab.cee.redhat.com/special-projects/tests/trustee.git
+    filter: component:trustee-kbs & tag:CI-Tier-1
 
 execute:
     how: tmt
